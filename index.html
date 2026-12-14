@@ -1,0 +1,1531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- htmlaunch:enhanced:v2 -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22hsl(343%2C72%25%2C58%25)%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22hsl(13%2C72%25%2C44%25)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2Csystem-ui%2C-apple-system%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EG%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#637b14">
+<meta name="description" content="Grade 9 Physical Science — Revision Quiz | deployed with HTMLaunch">
+<link rel="canonical" href="https://Macthesmalwa.github.io/grade-9-physical-science-revision-quiz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Grade 9 Physical Science — Revision Quiz">
+<meta property="og:title" content="Grade 9 Physical Science — Revision Quiz">
+<meta property="og:description" content="Grade 9 Physical Science — Revision Quiz | deployed with HTMLaunch">
+<meta property="og:url" content="https://Macthesmalwa.github.io/grade-9-physical-science-revision-quiz/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fgrade-9-physical-science-revision-quiz%2F?w=1200&h=630">
+<meta property="og:image:alt" content="Grade 9 Physical Science — Revision Quiz">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Grade 9 Physical Science — Revision Quiz">
+<meta name="twitter:description" content="Grade 9 Physical Science — Revision Quiz | deployed with HTMLaunch">
+<meta name="twitter:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fgrade-9-physical-science-revision-quiz%2F?w=1200&h=630">
+<meta name="twitter:image:alt" content="Grade 9 Physical Science — Revision Quiz">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grade 9 Physical Science — Revision Quiz</title>
+  <style>
+    :root {
+      --bg-main: #0b0f17;
+      --bg-card: #131a26;
+      --bg-elevated: #1a2436;
+      --bg-input: #0e141f;
+      --border: #27344d;
+      --text-main: #e6edf7;
+      --text-muted: #9aa8be;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --success: #22c55e;
+      --success-bg: rgba(34, 197, 94, 0.14);
+      --danger: #ef4444;
+      --danger-bg: rgba(239, 68, 68, 0.14);
+      --warning: #f59e0b;
+      --warning-bg: rgba(245, 158, 11, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 24px 14px 64px;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    header.quiz-header {
+      background: linear-gradient(135deg, #131c2e 0%, #0f1624 100%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 22px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    header.quiz-header h1 {
+      font-size: 1.65rem;
+      color: #f8fafc;
+      margin-bottom: 6px;
+    }
+
+    header.quiz-header p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--accent);
+    }
+
+    .sticky-progress {
+      position: sticky;
+      top: 10px;
+      z-index: 20;
+      background: rgba(19, 26, 38, 0.94);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 18px;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .progress-track {
+      flex: 1;
+      height: 10px;
+      background: var(--bg-input);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), #818cf8);
+      transition: width 0.25s ease;
+    }
+
+    .progress-label {
+      font-size: 0.9rem;
+      font-weight: 600;
+      white-space: nowrap;
+      color: var(--text-main);
+    }
+
+    .part-banner {
+      background: var(--bg-elevated);
+      border-left: 4px solid var(--accent);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 28px 0 16px;
+    }
+
+    .part-banner h2 {
+      font-size: 1.15rem;
+      color: var(--accent);
+      letter-spacing: 0.3px;
+    }
+
+    .part-banner p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .question-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .question-card.unanswered-highlight {
+      border-color: var(--warning);
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.22);
+    }
+
+    .question-card.correct-card {
+      border-color: var(--success);
+    }
+
+    .question-card.wrong-card {
+      border-color: var(--danger);
+    }
+
+    .q-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .q-text {
+      font-weight: 600;
+      font-size: 1rem;
+      color: #f1f5f9;
+    }
+
+    .q-marks {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .figure-box {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      margin: 12px 0 14px;
+      text-align: center;
+    }
+
+    .figure-box svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .figure-caption {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+      font-size: 0.95rem;
+    }
+
+    .option-label:hover {
+      background: var(--bg-elevated);
+      border-color: #3b4e70;
+    }
+
+    .option-label input[type="radio"] {
+      accent-color: var(--accent);
+      width: 17px;
+      height: 17px;
+      cursor: pointer;
+    }
+
+    .text-answer-input {
+      width: 100%;
+      background: var(--bg-input);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 14px;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .text-answer-input:focus {
+      border-color: var(--accent);
+    }
+
+    .feedback-box {
+      margin-top: 14px;
+      padding: 13px 15px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    .feedback-box.show {
+      display: block;
+    }
+
+    .feedback-box.correct {
+      background: var(--success-bg);
+      border: 1px solid rgba(34, 197, 94, 0.45);
+      color: #dcfce7;
+    }
+
+    .feedback-box.wrong {
+      background: var(--danger-bg);
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      color: #fee2e2;
+    }
+
+    .feedback-title {
+      font-weight: 700;
+      margin-bottom: 4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .feedback-detail {
+      color: var(--text-main);
+      opacity: 0.95;
+      white-space: pre-line;
+      margin-top: 4px;
+    }
+
+    .submit-area {
+      margin-top: 28px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      text-align: center;
+    }
+
+    .validation-msg {
+      color: var(--warning);
+      background: var(--warning-bg);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      font-size: 0.92rem;
+      display: none;
+    }
+
+    .validation-msg.show {
+      display: block;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 13px 26px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.1s ease, background 0.2s ease, opacity 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-submit {
+      background: var(--accent);
+      color: #06101b;
+    }
+
+    .btn-submit:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-reset {
+      background: var(--bg-elevated);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      margin-left: 10px;
+      display: none;
+    }
+
+    .btn-reset.show {
+      display: inline-block;
+    }
+
+    .btn-reset:hover {
+      background: #233047;
+    }
+
+    .summary-card {
+      display: none;
+      background: linear-gradient(135deg, #142238 0%, #101827 100%);
+      border: 1px solid var(--accent);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .summary-card.show {
+      display: block;
+    }
+
+    .summary-card h2 {
+      font-size: 1.45rem;
+      color: #f8fafc;
+      margin-bottom: 8px;
+    }
+
+    .score-big {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 8px 0;
+    }
+
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .stat-box {
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+    }
+
+    .stat-box span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .stat-box strong {
+      font-size: 1.15rem;
+      color: #f8fafc;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="quiz-header">
+      <h1>Grade 9 Physical Science — Revision Quiz</h1>
+      <p>Complete every question across all sections to unlock quiz submission and view detailed marks &amp; feedback.</p>
+      <div class="meta-bar">
+        <span>4 Parts Included</span>
+        <span>•</span>
+        <span>All Questions Required Before Submit</span>
+        <span>•</span>
+        <span>g = 9.8 m/s² where needed</span>
+      </div>
+    </header>
+
+    <div class="sticky-progress">
+      <div class="progress-label" id="progressText">Answered: 0 / 0</div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="progress-label" id="marksText">Total Marks: 0</div>
+    </div>
+
+    <div class="summary-card" id="summaryCard"></div>
+
+    <form id="quizForm" novalidate>
+      <div id="questionsContainer"></div>
+
+      <div class="submit-area">
+        <div class="validation-msg" id="validationMsg"></div>
+        <button type="submit" class="btn btn-submit" id="submitBtn">Submit Quiz</button>
+        <button type="button" class="btn btn-reset" id="resetBtn">Retake Quiz</button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    const rollerCoasterSVG = `
+      <div class="figure-box">
+        <svg viewBox="0 0 640 215" width="640" height="215" role="img" aria-label="Figure 1: Frictionless roller coaster track">
+          <line x1="40" y1="175" x2="600" y2="175" stroke="#64748b" stroke-width="2" />
+          <path d="M 55 55 C 125 55, 145 165, 215 165 C 285 165, 315 95, 375 95 C 435 95, 465 140, 555 140"
+                fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
+          <line x1="85" y1="58" x2="85" y2="175" stroke="#475569" stroke-dasharray="4,4" />
+          <line x1="215" y1="165" x2="215" y2="175" stroke="#475569" stroke-dasharray="4,4" />
+          <line x1="375" y1="95" x2="375" y2="175" stroke="#475569" stroke-dasharray="4,4" />
+          <line x1="535" y1="140" x2="535" y2="175" stroke="#475569" stroke-dasharray="4,4" />
+          <circle cx="85" cy="58" r="7" fill="#ef4444" />
+          <text x="85" y="40" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">Point A (h = 40 m)</text>
+          <circle cx="215" cy="165" r="7" fill="#ef4444" />
+          <text x="215" y="152" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">Point B (h = 0 m)</text>
+          <circle cx="375" cy="95" r="7" fill="#ef4444" />
+          <text x="375" y="78" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">Point C (h = 25 m)</text>
+          <circle cx="535" cy="140" r="7" fill="#ef4444" />
+          <text x="535" y="124" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">Point D (h = 10 m)</text>
+        </svg>
+        <div class="figure-caption">Figure 1: Frictionless roller coaster track showing positions A, B, C, and D (Use for Questions 5 &amp; 6).</div>
+      </div>
+    `;
+
+    const heatingCurveSVG = `
+      <div class="figure-box">
+        <svg viewBox="0 0 640 230" width="640" height="230" role="img" aria-label="Figure 2: Heating curve of H2O">
+          <line x1="85" y1="25" x2="85" y2="185" stroke="#94a3b8" stroke-width="2" />
+          <line x1="85" y1="185" x2="590" y2="185" stroke="#94a3b8" stroke-width="2" />
+          <line x1="80" y1="155" x2="90" y2="155" stroke="#94a3b8" stroke-width="2" />
+          <text x="72" y="159" fill="#cbd5e1" font-size="12" text-anchor="end">0°C</text>
+          <line x1="80" y1="80" x2="90" y2="80" stroke="#94a3b8" stroke-width="2" />
+          <text x="72" y="84" fill="#cbd5e1" font-size="12" text-anchor="end">100°C</text>
+          <text x="32" y="105" fill="#cbd5e1" font-size="12" font-weight="bold" transform="rotate(-90 32 105)" text-anchor="middle">Temp (°C)</text>
+          <text x="337" y="212" fill="#cbd5e1" font-size="12" font-weight="bold" text-anchor="middle">Heat Energy Added (Joules)</text>
+          <!-- Segment I -->
+          <line x1="100" y1="175" x2="155" y2="155" stroke="#38bdf8" stroke-width="3.5" />
+          <text x="122" y="172" fill="#f8fafc" font-size="11" font-weight="bold">I</text>
+          <!-- Segment II (Melting) -->
+          <line x1="155" y1="155" x2="255" y2="155" stroke="#f59e0b" stroke-width="3.5" />
+          <text x="205" y="146" fill="#fbbf24" font-size="11" font-weight="bold" text-anchor="middle">II (Melting)</text>
+          <!-- Segment III (Liquid) -->
+          <line x1="255" y1="155" x2="365" y2="80" stroke="#38bdf8" stroke-width="3.5" />
+          <text x="315" y="114" fill="#f8fafc" font-size="11" font-weight="bold">III (Liquid)</text>
+          <!-- Segment IV (Boiling) -->
+          <line x1="365" y1="80" x2="485" y2="80" stroke="#f59e0b" stroke-width="3.5" />
+          <text x="425" y="70" fill="#fbbf24" font-size="11" font-weight="bold" text-anchor="middle">IV (Boiling)</text>
+          <!-- Segment V -->
+          <line x1="485" y1="80" x2="545" y2="45" stroke="#38bdf8" stroke-width="3.5" />
+          <text x="520" y="42" fill="#f8fafc" font-size="11" font-weight="bold">V</text>
+        </svg>
+        <div class="figure-caption">Figure 2: Heating curve of H₂O showing temperature change as thermal energy is added (Use for Questions 11 &amp; 12).</div>
+      </div>
+    `;
+
+    const electrostaticSVG = `
+      <div class="figure-box">
+        <svg viewBox="0 0 640 165" width="640" height="165" role="img" aria-label="Figure 3: Electrostatic forces acting between suspended charged spheres">
+          <line x1="320" y1="15" x2="320" y2="135" stroke="#475569" stroke-dasharray="5,5" />
+          <!-- Pair X -->
+          <circle cx="115" cy="68" r="20" fill="rgba(239,68,68,0.18)" stroke="#ef4444" stroke-width="2.5" />
+          <text x="115" y="73" fill="#fca5a5" font-size="15" font-weight="bold" text-anchor="middle">+</text>
+          <line x1="142" y1="68" x2="178" y2="68" stroke="#38bdf8" stroke-width="2.5" />
+          <polygon points="178,63 188,68 178,73" fill="#38bdf8" />
+
+          <circle cx="245" cy="68" r="20" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="2.5" />
+          <text x="245" y="73" fill="#7dd3fc" font-size="16" font-weight="bold" text-anchor="middle">−</text>
+          <line x1="218" y1="68" x2="182" y2="68" stroke="#38bdf8" stroke-width="2.5" />
+          <polygon points="182,63 172,68 182,73" fill="#38bdf8" />
+          <text x="180" y="118" fill="#cbd5e1" font-size="12" font-weight="bold" text-anchor="middle">Pair X: Opposite Charges</text>
+
+          <!-- Pair Y -->
+          <circle cx="415" cy="68" r="20" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="2.5" />
+          <text x="415" y="73" fill="#7dd3fc" font-size="16" font-weight="bold" text-anchor="middle">−</text>
+          <line x1="388" y1="68" x2="358" y2="68" stroke="#f59e0b" stroke-width="2.5" />
+          <polygon points="358,63 348,68 358,73" fill="#f59e0b" />
+
+          <circle cx="535" cy="68" r="20" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="2.5" />
+          <text x="535" y="73" fill="#7dd3fc" font-size="16" font-weight="bold" text-anchor="middle">−</text>
+          <line x1="562" y1="68" x2="592" y2="68" stroke="#f59e0b" stroke-width="2.5" />
+          <polygon points="592,63 602,68 592,73" fill="#f59e0b" />
+          <text x="480" y="118" fill="#cbd5e1" font-size="12" font-weight="bold" text-anchor="middle">Pair Y: Like Charges</text>
+        </svg>
+        <div class="figure-caption">Figure 3: Electrostatic forces acting between suspended charged spheres (Use for Question 19).</div>
+      </div>
+    `;
+
+    const quizSections = [
+      {
+        part: "PART I — MULTIPLE CHOICE QUESTIONS",
+        subtitle: "Select the single best answer for each multiple-choice question (1 mark each).",
+        questions: [
+          {
+            id: "p1_q1",
+            type: "mcq",
+            marks: 1,
+            prompt: "1. In physics, when is scientific work done on an object?",
+            options: [
+              { key: "A", text: "A. Whenever a force is applied to the object" },
+              { key: "B", text: "B. Only when the object moves in the direction of the applied force" },
+              { key: "C", text: "C. Whenever an object is held stationary above the ground" },
+              { key: "D", text: "D. When the force applied is perpendicular to the object's motion" }
+            ],
+            answer: "B",
+            explanation: "Work requires both an applied force and displacement in the direction of that force (W = F × d)."
+          },
+          {
+            id: "p1_q2",
+            type: "mcq",
+            marks: 1,
+            prompt: "2. A student pushes against a solid brick wall with a force of 250 N for 30 seconds, and the wall does not move. How much work is done on the wall?",
+            options: [
+              { key: "A", text: "A. 0 J" },
+              { key: "B", text: "B. 8.3 J" },
+              { key: "C", text: "C. 250 J" },
+              { key: "D", text: "D. 7,500 J" }
+            ],
+            answer: "A",
+            explanation: "Because the wall does not move (d = 0 m), W = 250 N × 0 m = 0 J."
+          },
+          {
+            id: "p1_q3",
+            type: "mcq",
+            marks: 1,
+            prompt: "3. Which of the following forms of energy is stored in the chemical bonds of food and fossil fuels?",
+            options: [
+              { key: "A", text: "A. Kinetic energy" },
+              { key: "B", text: "B. Thermal energy" },
+              { key: "C", text: "C. Chemical potential energy" },
+              { key: "D", text: "D. Radiant energy" }
+            ],
+            answer: "C",
+            explanation: "Energy stored within molecular and atomic bonds is chemical potential energy."
+          },
+          {
+            id: "p1_q4",
+            type: "mcq",
+            marks: 1,
+            prompt: "4. If the velocity of a moving car is doubled while its mass remains constant, its kinetic energy will:",
+            options: [
+              { key: "A", text: "A. Stay the same" },
+              { key: "B", text: "B. Double (2×)" },
+              { key: "C", text: "C. Triple (3×)" },
+              { key: "D", text: "D. Quadruple (4×)" }
+            ],
+            answer: "D",
+            explanation: "Since KE = ½mv², doubling velocity (2v) increases kinetic energy by 2² = 4 times."
+          },
+          {
+            id: "p1_q5",
+            type: "mcq",
+            marks: 1,
+            prompt: "5. Refer to Figure 1. Assuming no friction, at which point does the roller coaster car have the greatest kinetic energy?",
+            extraHtml: rollerCoasterSVG,
+            options: [
+              { key: "A", text: "A. Point A" },
+              { key: "B", text: "B. Point B" },
+              { key: "C", text: "C. Point C" },
+              { key: "D", text: "D. Point D" }
+            ],
+            answer: "B",
+            explanation: "Point B is the lowest elevation (h = 0 m), where GPE is minimum and KE is maximum."
+          },
+          {
+            id: "p1_q6",
+            type: "mcq",
+            marks: 1,
+            prompt: "6. Refer to Figure 1. How does the total mechanical energy at Point A compare to the total mechanical energy at Point C on a frictionless track?",
+            options: [
+              { key: "A", text: "A. It is greater at Point A" },
+              { key: "B", text: "B. It is greater at Point C" },
+              { key: "C", text: "C. It is equal at both Point A and Point C" },
+              { key: "D", text: "D. It is zero at Point C" }
+            ],
+            answer: "C",
+            explanation: "On a frictionless track, total mechanical energy (KE + PE) remains constant at every point."
+          },
+          {
+            id: "p1_q7",
+            type: "mcq",
+            marks: 1,
+            prompt: "7. According to the Law of Conservation of Energy, when friction acts on a sliding box and slows it down, mechanical energy is primarily transformed into:",
+            options: [
+              { key: "A", text: "A. Nuclear energy" },
+              { key: "B", text: "B. Thermal energy" },
+              { key: "C", text: "C. Chemical potential energy" },
+              { key: "D", text: "D. Gravitational potential energy" }
+            ],
+            answer: "B",
+            explanation: "Friction converts macroscopic mechanical energy into microscopic thermal energy (heat)."
+          },
+          {
+            id: "p1_q8",
+            type: "mcq",
+            marks: 1,
+            prompt: "8. Temperature is best defined as a measure of the:",
+            options: [
+              { key: "A", text: "A. Total potential energy of all molecules in an object" },
+              { key: "B", text: "B. Average kinetic energy of the particles in an object" },
+              { key: "C", text: "C. Total amount of heat transferred between two objects" },
+              { key: "D", text: "D. Specific heat capacity of a material" }
+            ],
+            answer: "B",
+            explanation: "Temperature measures the average kinetic energy of individual particles in a substance."
+          },
+          {
+            id: "p1_q9",
+            type: "mcq",
+            marks: 1,
+            prompt: "9. A cup of boiling water at 100 °C and a large bathtub full of warm water at 40 °C are compared. Which statement is scientifically accurate?",
+            options: [
+              { key: "A", text: "A. The cup has higher temperature and more thermal energy" },
+              { key: "B", text: "B. The bathtub has higher temperature and less thermal energy" },
+              { key: "C", text: "C. The cup has higher temperature, but the bathtub has more thermal energy" },
+              { key: "D", text: "D. Both have identical thermal energy" }
+            ],
+            answer: "C",
+            explanation: "The cup has higher average particle KE (100 °C), but the bathtub has vastly more water molecules, giving it greater total thermal energy."
+          },
+          {
+            id: "p1_q10",
+            type: "mcq",
+            marks: 1,
+            prompt: "10. Which temperature scale is the SI base unit for temperature and has its zero point at absolute zero?",
+            options: [
+              { key: "A", text: "A. Fahrenheit (°F)" },
+              { key: "B", text: "B. Celsius (°C)" },
+              { key: "C", text: "C. Kelvin (K)" },
+              { key: "D", text: "D. Joule (J)" }
+            ],
+            answer: "C",
+            explanation: "Kelvin (K) is the SI unit for temperature; 0 K represents absolute zero (−273 °C)."
+          },
+          {
+            id: "p1_q11",
+            type: "mcq",
+            marks: 1,
+            prompt: "11. Refer to Figure 2. During segments II and IV, heat energy is continuously added, yet the temperature remains constant because the added energy is used to:",
+            extraHtml: heatingCurveSVG,
+            options: [
+              { key: "A", text: "A. Increase the average kinetic energy of molecules" },
+              { key: "B", text: "B. Break intermolecular bonds and change the state of matter" },
+              { key: "C", text: "C. Lower the specific heat capacity of water" },
+              { key: "D", text: "D. Destroy excess thermal energy" }
+            ],
+            answer: "B",
+            explanation: "During phase changes (plateaus II and IV), absorbed heat increases potential energy to overcome intermolecular forces rather than raising temperature."
+          },
+          {
+            id: "p1_q12",
+            type: "mcq",
+            marks: 1,
+            prompt: "12. Refer to Figure 2. In which segment is water entirely in the liquid phase while its average molecular kinetic energy is increasing?",
+            options: [
+              { key: "A", text: "A. Segment I" },
+              { key: "B", text: "B. Segment II" },
+              { key: "C", text: "C. Segment III" },
+              { key: "D", text: "D. Segment IV" }
+            ],
+            answer: "C",
+            explanation: "Segment III represents liquid water warming from 0 °C to 100 °C as average molecular KE rises."
+          },
+          {
+            id: "p1_q13",
+            type: "mcq",
+            marks: 1,
+            prompt: "13. Sand on a beach heats up much faster under the midday sun than ocean water because water has a:",
+            options: [
+              { key: "A", text: "A. Lower density than sand" },
+              { key: "B", text: "B. Much higher specific heat capacity than sand" },
+              { key: "C", text: "C. Lower boiling point than sand" },
+              { key: "D", text: "D. Higher thermal conductivity than sand" }
+            ],
+            answer: "B",
+            explanation: "Water has a very high specific heat capacity (4,184 J/kg·°C), so it absorbs large amounts of energy with little temperature rise."
+          },
+          {
+            id: "p1_q14",
+            type: "mcq",
+            marks: 1,
+            prompt: "14. Which method of thermal energy transfer occurs primarily in solids through direct particle-to-particle collisions?",
+            options: [
+              { key: "A", text: "A. Convection" },
+              { key: "B", text: "B. Radiation" },
+              { key: "C", text: "C. Conduction" },
+              { key: "D", text: "D. Insulation" }
+            ],
+            answer: "C",
+            explanation: "Conduction transfers thermal energy via direct collisions between adjacent particles in solids."
+          },
+          {
+            id: "p1_q15",
+            type: "mcq",
+            marks: 1,
+            prompt: "15. Warm air rising near a radiator and cooler, denser air sinking to take its place is an example of:",
+            options: [
+              { key: "A", text: "A. Conduction" },
+              { key: "B", text: "B. Convection" },
+              { key: "C", text: "C. Radiation" },
+              { key: "D", text: "D. Static discharge" }
+            ],
+            answer: "B",
+            explanation: "Convection is heat transfer by the bulk movement of fluids (liquids or gases) driven by density differences."
+          },
+          {
+            id: "p1_q16",
+            type: "mcq",
+            marks: 1,
+            prompt: "16. How does thermal energy from the Sun travel through the vacuum of space to reach Earth?",
+            options: [
+              { key: "A", text: "A. By conduction through space dust" },
+              { key: "B", text: "B. By convection currents in space" },
+              { key: "C", text: "C. By electromagnetic waves (radiation)" },
+              { key: "D", text: "D. By direct contact with Earth's atmosphere" }
+            ],
+            answer: "C",
+            explanation: "Electromagnetic radiation does not require a medium and travels across the vacuum of space."
+          },
+          {
+            id: "p1_q17",
+            type: "mcq",
+            marks: 1,
+            prompt: "17. An electrically neutral atom becomes a positively charged ion when it:",
+            options: [
+              { key: "A", text: "A. Gains protons" },
+              { key: "B", text: "B. Loses protons" },
+              { key: "C", text: "C. Gains electrons" },
+              { key: "D", text: "D. Loses electrons" }
+            ],
+            answer: "D",
+            explanation: "Losing negatively charged electrons leaves an excess of positively charged protons in the nucleus."
+          },
+          {
+            id: "p1_q18",
+            type: "mcq",
+            marks: 1,
+            prompt: "18. When a rubber balloon is rubbed against wool hair, electrons transfer from the hair to the balloon. What are the resulting charges?",
+            options: [
+              { key: "A", text: "A. Both the balloon and hair become negatively charged" },
+              { key: "B", text: "B. The balloon becomes negatively charged; the hair becomes positively charged" },
+              { key: "C", text: "C. The balloon becomes positively charged; the hair becomes negatively charged" },
+              { key: "D", text: "D. Both remain electrically neutral" }
+            ],
+            answer: "B",
+            explanation: "The balloon gains electrons (negative charge), while the hair loses electrons (positive charge)."
+          },
+          {
+            id: "p1_q19",
+            type: "mcq",
+            marks: 1,
+            prompt: "19. Refer to Figure 3. If the distance between the two spheres in Pair X is decreased by half, what happens to the electrostatic force between them?",
+            extraHtml: electrostaticSVG,
+            options: [
+              { key: "A", text: "A. The attractive force becomes weaker" },
+              { key: "B", text: "B. The attractive force becomes stronger" },
+              { key: "C", text: "C. The force changes from attraction to repulsion" },
+              { key: "D", text: "D. The force drops to zero" }
+            ],
+            answer: "B",
+            explanation: "Electrostatic force increases as the distance between charged objects decreases (inverse-square relationship)."
+          },
+          {
+            id: "p1_q20",
+            type: "mcq",
+            marks: 1,
+            prompt: "20. Which of the following materials is classified as an electrical insulator because its electrons are tightly bound to its atoms?",
+            options: [
+              { key: "A", text: "A. Copper wire" },
+              { key: "B", text: "B. Aluminum foil" },
+              { key: "C", text: "C. Rubber coating" },
+              { key: "D", text: "D. Silver coin" }
+            ],
+            answer: "C",
+            explanation: "Rubber holds its valence electrons tightly, preventing electric charge from flowing freely."
+          }
+        ]
+      },
+      {
+        part: "PART II — TRUE OR FALSE QUESTIONS",
+        subtitle: "Choose T if the statement is True or F if the statement is False (1 mark each).",
+        questions: [
+          {
+            id: "p2_q1",
+            type: "mcq",
+            marks: 1,
+            prompt: "1. Energy is defined as the ability to do work or cause change, and its SI unit is the Joule (J).",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "T",
+            explanation: "T — Correct definition and SI unit (Joule, J)."
+          },
+          {
+            id: "p2_q2",
+            type: "mcq",
+            marks: 1,
+            prompt: "2. Carrying a heavy backpack horizontally across a flat hallway at constant speed does positive gravitational work on the backpack.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "F",
+            explanation: "F — The upward lifting force is perpendicular (90°) to the horizontal motion, so gravitational work done is zero."
+          },
+          {
+            id: "p2_q3",
+            type: "mcq",
+            marks: 1,
+            prompt: "3. Elastic potential energy is stored in objects that are compressed or stretched, such as a bow or a spring.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "T",
+            explanation: "T — Deforming elastic materials stores elastic potential energy."
+          },
+          {
+            id: "p2_q4",
+            type: "mcq",
+            marks: 1,
+            prompt: "4. If two objects move at the exact same speed, the object with less mass has greater kinetic energy.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "F",
+            explanation: "F — Since KE = ½mv², at equal speed the object with more mass has greater kinetic energy."
+          },
+          {
+            id: "p2_q5",
+            type: "mcq",
+            marks: 1,
+            prompt: "5. Mechanical energy is the sum of an object's kinetic energy and potential energy.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "T",
+            explanation: "T — ME = KE + PE."
+          },
+          {
+            id: "p2_q6",
+            type: "mcq",
+            marks: 1,
+            prompt: "6. According to the Law of Conservation of Energy, energy can be created in power plants when fuel is burned.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "F",
+            explanation: "F — Energy cannot be created or destroyed; power plants transform chemical or nuclear energy into electrical energy."
+          },
+          {
+            id: "p2_q7",
+            type: "mcq",
+            marks: 1,
+            prompt: "7. As a ball is thrown straight upward, its kinetic energy decreases while its gravitational potential energy increases.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "T",
+            explanation: "T — As height increases and speed decreases, KE transforms into GPE."
+          },
+          {
+            id: "p2_q8",
+            type: "mcq",
+            marks: 1,
+            prompt: "8. Thermal energy depends on both the temperature of a substance and the total mass (number of particles) present.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "T",
+            explanation: "T — Thermal energy is the total kinetic and potential energy of all particles in an object."
+          },
+          {
+            id: "p2_q9",
+            type: "mcq",
+            marks: 1,
+            prompt: "9. Heat always flows spontaneously from a cooler object to a warmer object until thermal equilibrium is reached.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "F",
+            explanation: "F — Heat always flows spontaneously from a warmer object to a cooler object."
+          },
+          {
+            id: "p2_q10",
+            type: "mcq",
+            marks: 1,
+            prompt: "10. At absolute zero (0 K), the random translational motion of particles theoretically stops.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "T",
+            explanation: "T — 0 K (−273 °C) is the theoretical lowest possible temperature where molecular translational motion ceases."
+          },
+          {
+            id: "p2_q11",
+            type: "mcq",
+            marks: 1,
+            prompt: "11. A substance with a low specific heat capacity requires a large amount of heat energy to raise its temperature by 1 °C.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "F",
+            explanation: "F — A low specific heat capacity means a small amount of heat raises its temperature by 1 °C."
+          },
+          {
+            id: "p2_q12",
+            type: "mcq",
+            marks: 1,
+            prompt: "12. Metals such as copper and aluminum are good thermal conductors because they contain free-moving electrons.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "T",
+            explanation: "T — Delocalized electrons rapidly transfer kinetic energy throughout metal lattices."
+          },
+          {
+            id: "p2_q13",
+            type: "mcq",
+            marks: 1,
+            prompt: "13. Convection currents can occur easily in solid iron bars.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "F",
+            explanation: "F — Convection occurs only in fluids (liquids and gases), not in rigid solids."
+          },
+          {
+            id: "p2_q14",
+            type: "mcq",
+            marks: 1,
+            prompt: "14. Dark, matte surfaces absorb and emit thermal radiation better than light, shiny surfaces.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "T",
+            explanation: "T — Dark, matte surfaces are strong absorbers and emitters of infrared radiation."
+          },
+          {
+            id: "p2_q15",
+            type: "mcq",
+            marks: 1,
+            prompt: "15. Fiberglass insulation in house walls traps pockets of air to reduce heat transfer by conduction and convection.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "T",
+            explanation: "T — Trapped air pockets are poor conductors and prevent air circulation (convection)."
+          },
+          {
+            id: "p2_q16",
+            type: "mcq",
+            marks: 1,
+            prompt: "16. Protons and neutrons move freely between objects when static electricity is generated by friction.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "F",
+            explanation: "F — Only negatively charged electrons transfer between objects during friction; protons remain fixed in the nucleus."
+          },
+          {
+            id: "p2_q17",
+            type: "mcq",
+            marks: 1,
+            prompt: "17. The Law of Conservation of Charge states that electric charge cannot be created or destroyed, only transferred.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "T",
+            explanation: "T — Net electric charge in an isolated system remains constant."
+          },
+          {
+            id: "p2_q18",
+            type: "mcq",
+            marks: 1,
+            prompt: "18. Charging by induction occurs when a charged object is brought near a neutral conductor without touching it, causing charge separation.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "T",
+            explanation: "T — Induction rearranges charges within a conductor without direct physical contact."
+          },
+          {
+            id: "p2_q19",
+            type: "mcq",
+            marks: 1,
+            prompt: "19. An electric field surrounds every electric charge and exerts a force on other charges within that field.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "T",
+            explanation: "T — Electric fields mediate non-contact electrostatic attraction and repulsion."
+          },
+          {
+            id: "p2_q20",
+            type: "mcq",
+            marks: 1,
+            prompt: "20. Grounding provides a safe pathway for excess electric charge to flow into Earth.",
+            options: [
+              { key: "T", text: "T — True" },
+              { key: "F", text: "F — False" }
+            ],
+            answer: "T",
+            explanation: "T — Earth acts as a vast reservoir that safely absorbs or supplies electrons."
+          }
+        ]
+      },
+      {
+        part: "PART III — COMPLETE THE STATEMENTS",
+        subtitle: "Type the correct scientific term or concept to fill each blank (1 mark each).",
+        questions: [
+          {
+            id: "p3_q1",
+            type: "text",
+            marks: 1,
+            prompt: "1. The SI unit used to measure both work and energy is the _______________________.",
+            placeholder: "Type your answer...",
+            accepted: ["joule", "joule (j)", "j"],
+            displayAnswer: "Joule (J)",
+            explanation: "The SI unit of both work and energy is the Joule (J)."
+          },
+          {
+            id: "p3_q2",
+            type: "text",
+            marks: 1,
+            prompt: "2. The energy an object possesses due to its motion is called _______________________ energy.",
+            placeholder: "Type your answer...",
+            accepted: ["kinetic", "kinetic energy"],
+            displayAnswer: "kinetic",
+            explanation: "The energy of motion is called kinetic energy."
+          },
+          {
+            id: "p3_q3",
+            type: "text",
+            marks: 1,
+            prompt: "3. Gravitational potential energy depends on an object's mass, the acceleration due to gravity, and its _______________________ above a reference point.",
+            placeholder: "Type your answer...",
+            accepted: ["height"],
+            displayAnswer: "height",
+            explanation: "GPE = m × g × h depends on mass, gravity, and height above a reference point."
+          },
+          {
+            id: "p3_q4",
+            type: "text",
+            marks: 1,
+            prompt: "4. When a pendulum swings through its lowest point, its gravitational potential energy is at a minimum and its kinetic energy is at a _______________________.",
+            placeholder: "Type your answer...",
+            accepted: ["maximum", "max"],
+            displayAnswer: "maximum",
+            explanation: "At the lowest point of a pendulum's swing, gravitational potential energy is minimum and kinetic energy is maximum."
+          },
+          {
+            id: "p3_q5",
+            type: "text",
+            marks: 1,
+            prompt: "5. The transfer of thermal energy between objects that are at different temperatures is known as _______________________.",
+            placeholder: "Type your answer...",
+            accepted: ["heat"],
+            displayAnswer: "heat",
+            explanation: "Thermal energy transferred due to a temperature difference is called heat."
+          },
+          {
+            id: "p3_q6",
+            type: "text",
+            marks: 1,
+            prompt: "6. The amount of heat required to raise the temperature of 1 kg of a material by 1 °C is its _______________________.",
+            placeholder: "Type your answer...",
+            accepted: ["specific heat", "specific heat capacity"],
+            displayAnswer: "specific heat (or specific heat capacity)",
+            explanation: "Specific heat (or specific heat capacity) is the heat needed to raise 1 kg of a substance by 1 °C."
+          },
+          {
+            id: "p3_q7",
+            type: "text",
+            marks: 1,
+            prompt: "7. Sea breezes along a coastline during a sunny afternoon are caused by circular air movements called _______________________ currents.",
+            placeholder: "Type your answer...",
+            accepted: ["convection"],
+            displayAnswer: "convection",
+            explanation: "Convection currents drive air circulation such as afternoon sea breezes."
+          },
+          {
+            id: "p3_q8",
+            type: "text",
+            marks: 1,
+            prompt: "8. Unlike conduction and convection, _______________________ does not require matter (a medium) to transfer thermal energy.",
+            placeholder: "Type your answer...",
+            accepted: ["radiation", "thermal radiation"],
+            displayAnswer: "radiation",
+            explanation: "Radiation transfers thermal energy via electromagnetic waves without needing a material medium."
+          },
+          {
+            id: "p3_q9",
+            type: "text",
+            marks: 1,
+            prompt: "9. According to the fundamental law of electrostatics, like charges _______________________ each other and opposite charges attract each other.",
+            placeholder: "Type your answer...",
+            accepted: ["repel"],
+            displayAnswer: "repel",
+            explanation: "Like charges repel each other, while opposite charges attract."
+          },
+          {
+            id: "p3_q10",
+            type: "text",
+            marks: 1,
+            prompt: "10. A material through which electric charges can flow easily, such as copper or gold, is called an electrical _______________________.",
+            placeholder: "Type your answer...",
+            accepted: ["conductor"],
+            displayAnswer: "conductor",
+            explanation: "Materials that allow electric charges to move easily are electrical conductors."
+          }
+        ]
+      },
+      {
+        part: "PART IV — PROBLEM-SOLVING QUESTIONS",
+        subtitle: "Enter your final numeric/unit answer for each problem (2 marks each). Use g = 9.8 m/s² where needed.",
+        questions: [
+          {
+            id: "p4_q1",
+            type: "text",
+            marks: 2,
+            prompt: "1. Work: A warehouse worker applies a horizontal force of 140 N to push a crate 6.5 m across a level floor. Calculate the amount of work done on the crate.",
+            placeholder: "Enter answer (e.g., 910 J)...",
+            accepted: ["910", "910 j", "910j", "w = 910 j", "w=910j"],
+            displayAnswer: "W = 910 J",
+            explanation: "Given: F = 140 N, d = 6.5 m\nFormula & Substitution: W = F × d = 140 N × 6.5 m\nAnswer: W = 910 J"
+          },
+          {
+            id: "p4_q2",
+            type: "text",
+            marks: 2,
+            prompt: "2. Work & Distance: A crane performs 18,000 J of work to lift a steel beam vertically using a force of 3,000 N. How high was the steel beam lifted?",
+            placeholder: "Enter answer (e.g., 6 m)...",
+            accepted: ["6", "6 m", "6m", "d = 6 m", "d=6m"],
+            displayAnswer: "d = 6 m",
+            explanation: "Given: W = 18,000 J, F = 3,000 N\nFormula & Substitution: d = W / F = 18,000 J / 3,000 N\nAnswer: d = 6 m"
+          },
+          {
+            id: "p4_q3",
+            type: "text",
+            marks: 2,
+            prompt: "3. Gravitational Potential Energy: A 4.5 kg textbook is placed on a high library shelf 2.2 m above the floor. Calculate its gravitational potential energy relative to the floor.",
+            placeholder: "Enter answer (e.g., 97.02 J)...",
+            accepted: ["97.02", "97.02 j", "97.02j", "gpe = 97.02 j", "gpe=97.02j"],
+            displayAnswer: "GPE = 97.02 J",
+            explanation: "Given: m = 4.5 kg, g = 9.8 m/s², h = 2.2 m\nFormula & Substitution: GPE = m × g × h = 4.5 kg × 9.8 m/s² × 2.2 m\nAnswer: GPE = 97.02 J"
+          },
+          {
+            id: "p4_q4",
+            type: "text",
+            marks: 2,
+            prompt: "4. Kinetic Energy: A soccer ball with a mass of 0.45 kg is kicked and travels at a speed of 18 m/s. Calculate the kinetic energy of the soccer ball.",
+            placeholder: "Enter answer (e.g., 72.9 J)...",
+            accepted: ["72.9", "72.9 j", "72.9j", "ke = 72.9 j", "ke=72.9j"],
+            displayAnswer: "KE = 72.9 J",
+            explanation: "Given: m = 0.45 kg, v = 18 m/s\nFormula & Substitution: KE = ½ × m × v² = 0.5 × 0.45 kg × (18 m/s)² = 0.225 × 324\nAnswer: KE = 72.9 J"
+          },
+          {
+            id: "p4_q5",
+            type: "text",
+            marks: 2,
+            prompt: "5. Conservation of Mechanical Energy: A 2.0 kg rock is dropped from rest at the top of a 15 m cliff. Assuming air resistance is negligible, find: (a) its initial gravitational potential energy at the top, and (b) its kinetic energy just before hitting the ground.",
+            placeholder: "Enter answers for (a) and (b) (e.g., 294 J and 294 J)...",
+            accepted: ["294", "294 j", "294 j and 294 j", "294j and 294j", "(a) 294 j (b) 294 j", "a: 294 j, b: 294 j"],
+            displayAnswer: "(a) Initial GPE = 294 J, (b) Final KE = 294 J",
+            explanation: "(a) Initial GPE: GPE = m × g × h = 2.0 kg × 9.8 m/s² × 15 m = 294 J\n(b) Final KE: By conservation of mechanical energy (GPE at the top = KE at the bottom), KE = 294 J"
+          },
+          {
+            id: "p4_q6",
+            type: "text",
+            marks: 2,
+            prompt: "6. Conservation of Mechanical Energy & Speed: At a certain point along a frictionless slide, a 50 kg skater has 1,200 J of gravitational potential energy and 900 J of kinetic energy. What is the skater's total mechanical energy, and what is the skater's kinetic energy when she reaches the bottom (h = 0 m)?",
+            placeholder: "Enter answers (e.g., 2,100 J and 2,100 J)...",
+            accepted: ["2100", "2,100", "2100 j", "2,100 j", "2,100 j and 2,100 j", "2100j and 2100j"],
+            displayAnswer: "Total Mechanical Energy = 2,100 J; KE at Bottom = 2,100 J",
+            explanation: "Total Mechanical Energy: ME = KE + PE = 900 J + 1,200 J = 2,100 J\nKE at the Bottom (h = 0 m): At h = 0 m, PE = 0 J, so all mechanical energy is kinetic: KE = 2,100 J"
+          },
+          {
+            id: "p4_q7",
+            type: "text",
+            marks: 2,
+            prompt: "7. Temperature Conversion: Liquid nitrogen boils at −196 °C, while a comfortable classroom is at 22 °C. Convert both temperatures to the Kelvin (K) scale.",
+            placeholder: "Enter answers (e.g., 77 K and 295 K)...",
+            accepted: ["77 k and 295 k", "77k and 295k", "77, 295", "77 and 295", "tk = -196 + 273 = 77 k; tk = 22 + 273 = 295 k"],
+            displayAnswer: "Liquid Nitrogen: 77 K; Classroom: 295 K",
+            explanation: "Liquid Nitrogen: Tk = Tc + 273 = −196 + 273 = 77 K\nClassroom: Tk = Tc + 273 = 22 + 273 = 295 K"
+          },
+          {
+            id: "p4_q8",
+            type: "text",
+            marks: 2,
+            prompt: "8. Specific Heat & Thermal Energy: How much thermal energy (Q) is needed to raise the temperature of 2.5 kg of water (c = 4,184 J/kg·°C) from 20 °C to 85 °C?",
+            placeholder: "Enter answer (e.g., 679,900 J or 679.9 kJ)...",
+            accepted: ["679900", "679,900", "679900 j", "679,900 j", "679.9 kj", "679.9kj", "q = 679,900 j"],
+            displayAnswer: "Q = 679,900 J (or 679.9 kJ)",
+            explanation: "Given: m = 2.5 kg, c = 4,184 J/kg·°C, ΔT = 85 °C − 20 °C = 65 °C\nFormula & Substitution: Q = m × c × ΔT = 2.5 kg × 4,184 J/kg·°C × 65 °C\nAnswer: Q = 679,900 J (or 679.9 kJ)"
+          },
+          {
+            id: "p4_q9",
+            type: "text",
+            marks: 2,
+            prompt: "9. Determining Specific Heat Capacity: A 0.50 kg block of an unknown metal absorbs 4,500 J of heat, causing its temperature to rise from 25 °C to 45 °C. Calculate the specific heat capacity (c) of the metal.",
+            placeholder: "Enter answer (e.g., 450 J/kg·°C)...",
+            accepted: ["450", "450 j/kg·°c", "450 j/kg*c", "450 j/kgc", "c = 450 j/kg·°c"],
+            displayAnswer: "c = 450 J/kg·°C",
+            explanation: "Given: Q = 4,500 J, m = 0.50 kg, ΔT = 45 °C − 25 °C = 20 °C\nFormula & Substitution: c = Q / (m × ΔT) = 4,500 J / (0.50 kg × 20 °C) = 4,500 / 10\nAnswer: c = 450 J/kg·°C"
+          },
+          {
+            id: "p4_q10",
+            type: "text",
+            marks: 2,
+            prompt: "10. Electric Charge Conservation: Two identical insulated metal spheres, Sphere A and Sphere B, carry charges of +8 μC and −2 μC respectively. If the two spheres are touched together and then separated, what is the net charge on each sphere? (Hint: Charge divides equally between identical conductors.)",
+            placeholder: "Enter answer (e.g., +3 μC on each sphere)...",
+            accepted: ["+3", "3", "+3 μc", "3 μc", "+3 uc", "3 uc", "+3 μc on each sphere", "3 μc on each sphere"],
+            displayAnswer: "+3 μC on each sphere",
+            explanation: "Total Net Charge: Q(total) = (+8 μC) + (−2 μC) = +6 μC\nCharge on Each Sphere After Separation: Q(each) = +6 μC / 2 = +3 μC on each sphere"
+          }
+        ]
+      }
+    ];
+
+    const allQuestions = quizSections.flatMap((sec) => sec.questions);
+    const totalMarks = allQuestions.reduce((sum, q) => sum + q.marks, 0);
+    let isSubmitted = false;
+
+    const container = document.getElementById("questionsContainer");
+    const quizForm = document.getElementById("quizForm");
+    const progressText = document.getElementById("progressText");
+    const progressFill = document.getElementById("progressFill");
+    const marksText = document.getElementById("marksText");
+    const validationMsg = document.getElementById("validationMsg");
+    const summaryCard = document.getElementById("summaryCard");
+    const resetBtn = document.getElementById("resetBtn");
+    const submitBtn = document.getElementById("submitBtn");
+
+    marksText.textContent = `Total Marks: ${totalMarks}`;
+
+    function renderQuiz() {
+      container.innerHTML = "";
+
+      quizSections.forEach((section) => {
+        const banner = document.createElement("div");
+        banner.className = "part-banner";
+        banner.innerHTML = `<h2>${section.part}</h2><p>${section.subtitle}</p>`;
+        container.appendChild(banner);
+
+        section.questions.forEach((q) => {
+          const card = document.createElement("div");
+          card.className = "question-card";
+          card.id = `card_${q.id}`;
+
+          let inputHtml = "";
+          if (q.type === "mcq") {
+            inputHtml = `<div class="options-list">` +
+              q.options.map((opt) => `
+                <label class="option-label">
+                  <input type="radio" name="${q.id}" value="${opt.key}" />
+                  <span>${opt.text}</span>
+                </label>
+              `).join("") +
+            `</div>`;
+          } else {
+            inputHtml = `
+              <input
+                type="text"
+                class="text-answer-input"
+                id="input_${q.id}"
+                name="${q.id}"
+                placeholder="${q.placeholder || "Enter your answer..."}"
+                autocomplete="off"
+              />
+            `;
+          }
+
+          card.innerHTML = `
+            <div class="q-top">
+              <div class="q-text">${q.prompt}</div>
+              <div class="q-marks">${q.marks} ${q.marks === 1 ? "Mark" : "Marks"}</div>
+            </div>
+            ${q.extraHtml || ""}
+            ${inputHtml}
+            <div class="feedback-box" id="feedback_${q.id}"></div>
+          `;
+
+          container.appendChild(card);
+        });
+      });
+
+      attachListeners();
+      updateProgress();
+    }
+
+    function getUserAnswer(q) {
+      if (q.type === "mcq") {
+        const checked = document.querySelector(`input[name="${q.id}"]:checked`);
+        return checked ? checked.value.trim() : "";
+      } else {
+        const input = document.getElementById(`input_${q.id}`);
+        return input ? input.value.trim() : "";
+      }
+    }
+
+    function normalizeText(str) {
+      return str
+        .toLowerCase()
+        .replace(/−/g, "-")
+        .replace(/–/g, "-")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function isCorrect(q, userAns) {
+      if (q.type === "mcq") {
+        return userAns === q.answer;
+      }
+      const norm = normalizeText(userAns);
+      return q.accepted.some((acc) => normalizeText(acc) === norm);
+    }
+
+    function updateProgress() {
+      const answeredCount = allQuestions.filter((q) => getUserAnswer(q).length > 0).length;
+      const pct = Math.round((answeredCount / allQuestions.length) * 100);
+      progressText.textContent = `Answered: ${answeredCount} / ${allQuestions.length}`;
+      progressFill.style.width = `${pct}%`;
+
+      if (answeredCount === allQuestions.length) {
+        validationMsg.classList.remove("show");
+      }
+    }
+
+    function attachListeners() {
+      allQuestions.forEach((q) => {
+        const card = document.getElementById(`card_${q.id}`);
+        if (q.type === "mcq") {
+          document.querySelectorAll(`input[name="${q.id}"]`).forEach((radio) => {
+            radio.addEventListener("change", () => {
+              card.classList.remove("unanswered-highlight");
+              updateProgress();
+            });
+          });
+        } else {
+          const input = document.getElementById(`input_${q.id}`);
+          input.addEventListener("input", () => {
+            card.classList.remove("unanswered-highlight");
+            updateProgress();
+          });
+        }
+      });
+    }
+
+    quizForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      const unanswered = allQuestions.filter((q) => getUserAnswer(q).length === 0);
+      document.querySelectorAll(".question-card").forEach((c) => c.classList.remove("unanswered-highlight"));
+
+      if (unanswered.length > 0) {
+        unanswered.forEach((q) => {
+          document.getElementById(`card_${q.id}`).classList.add("unanswered-highlight");
+        });
+        validationMsg.textContent = `Please attempt all questions before submitting! (${unanswered.length} question${unanswered.length > 1 ? "s" : ""} remaining — highlighted in amber.)`;
+        validationMsg.classList.add("show");
+
+        const firstUnansweredCard = document.getElementById(`card_${unanswered[0].id}`);
+        firstUnansweredCard.scrollIntoView({ behavior: "smooth", block: "center" });
+        return;
+      }
+
+      validationMsg.classList.remove("show");
+      isSubmitted = true;
+
+      let earnedMarks = 0;
+      let correctCount = 0;
+
+      allQuestions.forEach((q) => {
+        const userAns = getUserAnswer(q);
+        const right = isCorrect(q, userAns);
+        const card = document.getElementById(`card_${q.id}`);
+        const fb = document.getElementById(`feedback_${q.id}`);
+
+        card.classList.remove("correct-card", "wrong-card");
+        fb.className = "feedback-box show " + (right ? "correct" : "wrong");
+
+        if (right) {
+          earnedMarks += q.marks;
+          correctCount += 1;
+          card.classList.add("correct-card");
+          fb.innerHTML = `
+            <div class="feedback-title">
+              <span>✔ Correct</span>
+              <span>+${q.marks} / ${q.marks} ${q.marks === 1 ? "Mark" : "Marks"}</span>
+            </div>
+            <div class="feedback-detail">${q.explanation}</div>
+          `;
+        } else {
+          card.classList.add("wrong-card");
+          const correctLabel = q.type === "mcq" ? q.answer : q.displayAnswer;
+          fb.innerHTML = `
+            <div class="feedback-title">
+              <span>✘ Incorrect — Expected: ${correctLabel}</span>
+              <span>0 / ${q.marks} ${q.marks === 1 ? "Mark" : "Marks"}</span>
+            </div>
+            <div class="feedback-detail">Your answer: ${userAns}\n${q.explanation}</div>
+          `;
+        }
+      });
+
+      document.querySelectorAll("input").forEach((el) => {
+        el.disabled = true;
+      });
+
+      const percentage = ((earnedMarks / totalMarks) * 100).toFixed(1);
+      summaryCard.innerHTML = `
+        <h2>Quiz Submitted — Results &amp; Feedback</h2>
+        <div class="score-big">${earnedMarks} / ${totalMarks} Marks (${percentage}%)</div>
+        <p style="color: var(--text-muted);">Detailed feedback and worked solutions are displayed under every question below.</p>
+        <div class="breakdown-grid">
+          <div class="stat-box">
+            <span>Questions Correct</span>
+            <strong>${correctCount} / ${allQuestions.length}</strong>
+          </div>
+          <div class="stat-box">
+            <span>Marks Earned</span>
+            <strong>${earnedMarks} Marks</strong>
+          </div>
+          <div class="stat-box">
+            <span>Percentage</span>
+            <strong>${percentage}%</strong>
+          </div>
+        </div>
+      `;
+      summaryCard.classList.add("show");
+      submitBtn.style.display = "none";
+      resetBtn.classList.add("show");
+      summaryCard.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    resetBtn.addEventListener("click", () => {
+      isSubmitted = false;
+      summaryCard.classList.remove("show");
+      validationMsg.classList.remove("show");
+      submitBtn.style.display = "inline-block";
+      resetBtn.classList.remove("show");
+      renderQuiz();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    renderQuiz();
+  </script>
+</body>
+</html>
+
